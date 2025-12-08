@@ -13,6 +13,7 @@ import java.util.List;
 
 import static org.mockito.Mockito.*;
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.mockito.MockitoAnnotations.openMocks;
 
 class TaskServiceTest {
 
@@ -23,7 +24,7 @@ class TaskServiceTest {
     private TaskService taskService;
 
     public TaskServiceTest() {
-        AutoCloseable autoCloseable = MockitoAnnotations.openMocks(this);
+        openMocks(this);
     }
 
     @Test
