@@ -13,5 +13,16 @@ Spring Boot backend for creating and viewing tasks.
 ---
 - Backend available at http://localhost:4000 (default port)
 - Documentation via SpringDoc OpenAPI at http://localhost:4000/swagger-ui.html (default port)
-
-
+---
+### Tests
+The project includes the following tests:
+- TaskServiceTest - testing createTask and getAllTasks at service layer
+- TaskControllerTest - testing endpoints for getting and creating tasks
+Run all tests:
+```bash
+./gradlew test
+```
+Test reports are generated at:
+```commandline
+build/reports/tests/test/index.html
+```
